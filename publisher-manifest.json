@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ad27742c0ebe5a11542e55a2",
+  "owner": "amjgaa",
+  "repo": "page-d367af61722971df17d7edfe",
+  "title": "LanYu",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d367af61722971df17d7edfe",
+      "a": "LanYu",
+      "b": "2027官方最新地址导航",
+      "entity": "LanYu",
+      "brand": "LanYu",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d82986025487c215c2cdd4f7a5966736d7196da2d98931b4733f8fc709e149b6",
+      "content": {
+        "primary_entity": "LanYu",
+        "keyword1": "LanYu",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付与年付价格透明。基础版每月100GB流量，适合3台设备；旗舰版每月300GB，支持5台设备并搭载IPLC专线；团队版每月1000GB，可20台设备同时在线。按年付可节省两个月费用。",
+          "AI_HERO_SUBTITLE": "多设备订阅按需选择",
+          "AI_HERO_INTRO": "LanYu 为海外网络加速提供基础版、旗舰版与团队版三档订阅。流量从每月100GB到1000GB，设备数从3台到20台，年付价格更实惠，适合个人、家庭与小型团队按需选择。",
+          "AI_VISUAL_TITLE": "LanYu 加速订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同设备数",
+          "AI_HIGHLIGHT_2": "年付价格节省两个月费用",
+          "AI_HIGHLIGHT_3": "旗舰版搭载IPLC专线",
+          "AI_FEATURES_TITLE": "LanYu 订阅特点",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和专线质量三个角度出发，匹配不同使用场景的订阅方案。",
+          "AI_FEATURE_TITLE_1": "设备数量灵活",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版20台，覆盖手机、平板与桌面多端同时在线。",
+          "AI_FEATURE_TITLE_2": "流量梯度清晰",
+          "AI_FEATURE_TEXT_2": "每月100GB、300GB与1000GB三档流量，轻度浏览、流媒体与多设备共享都有对应选择。",
+          "AI_FEATURE_TITLE_3": "专线加速优化",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供IPLC专线及高带宽节点，适合对延迟敏感的游戏与远程协作场景。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同操作系统的订阅导入方式不同，请根据设备类型选择合适客户端并参照对应文档配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按年付均节省两个月费用。",
+          "AI_GUIDE_TITLE": "三步完成订阅",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量需求，再选择套餐，最后依据客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "确认使用需求",
+          "AI_STEP_TEXT_1": "统计同时在线设备数量与每月大致流量消耗，判断是否需要流媒体解锁或专线加速。",
+          "AI_STEP_TITLE_2": "选择订阅套餐",
+          "AI_STEP_TEXT_2": "参考三档套餐的设备数与流量额度，选择月付或年付方式，年付可节省两个月费用。",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_STEP_TEXT_3": "根据设备系统选择对应客户端，按照其订阅导入说明添加节点并开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "LanYu 订阅按需匹配",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择合适套餐，开始配置订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合轻度浏览与基础流媒体。旗舰版 300GB、5 台设备并含 IPLC 专线与全节点流媒体解锁，适合多设备用户。团队版 1000GB、20 台设备并有 VIP 高带宽节点，适合小型团队。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时，可以在多台设备共用同一订阅，但同一时间在线设备数会受套餐限制，建议按常用设备数量选择档位。",
+          "AI_FAQ_ANSWER_3": "月付适合短期体验，年付按年一次性支付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于节省两个月费用。流量按自然月重置，未用完不结转。",
+          "AI_FAQ_ANSWER_4": "在客户端中新增订阅配置，粘贴购买后获得的订阅链接，更新节点列表后选择延迟较低的节点连接。Windows 可用 Clash Verge，macOS 用 ClashX，Android 用 v2rayNG，iOS 用 Shadowrocket。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点。普通线路节点池覆盖基础版，适合日常流媒体与网页访问。若对延迟敏感，优先选择旗舰版或团队版。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "月付和年付如何选择？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "哪些套餐适合游戏加速？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "618lzi.cn",
+    "host": "618lzi.cn"
+  },
+  "file_hashes": {
+    "index.html": "a4695284edf467761b13f7fc80b10578240ce4966a9865556ff90a0a7a819259",
+    "sitemap.xml": "19aa826821e6036b93d158eeabe6214b2b321b73cb9149d2d56bc8f8a4e02ca5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0f0d7423b9e34960efc8c5c3c77da03e9564b6ee99da52406e431932e9859f67",
+    "robots.txt": "62494f32085161ed9249c6ef6600e8aa3cdadc0d25893b569e2b7a6fecfb1d10",
+    "655d7d5c561b5257b7b67097545bcbea.txt": "201c2abf10f79b4b163edccb9240155d61ef0000838e201fbdbd4f1c5ea7386e"
+  },
+  "revision": "06ccf669c774b9945773f2070c9f263b309aba11b0de914208c7381ac986a189"
+}
